@@ -1,0 +1,27 @@
+{
+  "name": "hatarido-figyelo",
+  "version": "0.3.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run build"
+  },
+  "dependencies": {
+    "next": "15.5.2",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "lucide-react": "0.542.0"
+  },
+  "devDependencies": {
+    "typescript": "5.9.2",
+    "tailwindcss": "latest",
+    "@tailwindcss/postcss": "latest"
+  },
+  "description": "Határidő figyelő - GitHub/Vercel-ready starter package",
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
